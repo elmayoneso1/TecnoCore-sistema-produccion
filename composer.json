@@ -1,0 +1,6 @@
+{
+    "require": {
+        "markrogoyski/math-php": "^2.10",
+        "laravelcollective/html": "^6.4"
+    }
+}
